@@ -218,7 +218,7 @@
       "target": "Valence, arousal, and dominance",
       "obtained": "Post-trial self-rating on 1-5 Self-Assessment Manikins",
       "source": "katsigiannis2018dreamer",
-      "source_link": "https://doi.org/10.1109/JBHI.2017.2688239",
+      "source_link": "https://doi.org/10.1109/jbhi.2017.2688239",
       "refs": [
         "katsigiannis2018dreamer"
       ]
@@ -231,7 +231,7 @@
       "target": "Valence and arousal",
       "obtained": "Post-clip self-rating, complemented by external annotation",
       "source": "mirandacorrea2021amigos",
-      "source_link": "https://doi.org/10.1109/TAFFC.2018.2884461",
+      "source_link": "https://doi.org/10.1109/taffc.2018.2884461",
       "refs": [
         "mirandacorrea2021amigos"
       ]
@@ -244,7 +244,7 @@
       "target": "Seven emotion categories",
       "obtained": "Post-video ratings on PANAS, SAM, and DES questionnaires",
       "source": "song2019mped",
-      "source_link": "https://doi.org/10.1109/ACCESS.2019.2891579",
+      "source_link": "https://doi.org/10.1109/access.2019.2891579",
       "refs": [
         "song2019mped"
       ]
@@ -270,7 +270,7 @@
       "target": "Seven emotion categories with intensity ratings",
       "obtained": "Self-report",
       "source": "guo2026mad",
-      "source_link": "https://doi.org/10.48550/arXiv.2603.06206",
+      "source_link": "https://doi.org/10.48550/arxiv.2603.06206",
       "refs": [
         "guo2026mad"
       ]
@@ -344,11 +344,11 @@
   "papers": [
     {
       "key": "liu2024fewchannel",
-      "title": "Emotion Recognition From Few-Channel EEG Signals by Integrating Deep Feature Aggregation and Transfer Learning",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "Emotion recognition from few-channel EEG signals by integrating deep feature aggregation and transfer learning",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2024",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2023.3336531",
+      "doi": "https://doi.org/10.1109/taffc.2023.3336531",
       "arxiv": "",
       "url": "",
       "primary_area": "signal",
@@ -367,7 +367,7 @@
     {
       "key": "qasim2023neuronal",
       "title": "Neuronal activity in the human amygdala and hippocampus enhances emotional memory encoding",
-      "venue": "Nature Human Behaviour",
+      "venue": "Nat. Hum. Behav.",
       "year": "2023",
       "type": "article",
       "doi": "https://doi.org/10.1038/s41562-022-01502-8",
@@ -389,7 +389,7 @@
     {
       "key": "dehghani2020probing",
       "title": "Probing fMRI brain connectivity and activity changes during emotion regulation by EEG neurofeedback",
-      "venue": "Frontiers in Human Neuroscience",
+      "venue": "Front. Hum. Neurosci.",
       "year": "2023",
       "type": "article",
       "doi": "https://doi.org/10.3389/fnhum.2022.988890",
@@ -411,34 +411,12 @@
       "note": "fMRI connectivity during emotion regulation, the imaging counterpart."
     },
     {
-      "key": "kim2026closed",
-      "title": "Closed-Loop Brain-Computer Interfaces (BCI) Enhanced With AI-Driven Neurofeedback Using Soft Bioelectronic Networks: A Comparative Study With IBRAINTECH and Proposal of a New Hybrid Model",
-      "venue": "International Journal of Grid Computing & Applications",
-      "year": "2026",
-      "type": "article",
-      "doi": "https://doi.org/10.5121/ijgca.2026.17101",
-      "arxiv": "",
-      "url": "",
-      "primary_area": "corpora",
-      "areas": [
-        "corpora"
-      ],
-      "tier": "Foundations",
-      "sections": [
-        "Target validity"
-      ],
-      "cite_count": 1,
-      "code": "",
-      "levels": [],
-      "note": "Soft bioelectronic interfaces for closed-loop neurofeedback."
-    },
-    {
       "key": "pham2026cross",
-      "title": "Cross-Subject Intracranial EEG Reconstruction from Scalp Recordings Using Multi-Scale Cross-Attention Transformers",
+      "title": "Cross-subject intracranial EEG reconstruction from scalp recordings using multi-scale cross-attention transformers",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2605.18897",
+      "doi": "https://doi.org/10.48550/arxiv.2605.18897",
       "arxiv": "https://arxiv.org/abs/2605.18897",
       "url": "",
       "primary_area": "corpora",
@@ -455,34 +433,12 @@
       "note": "Reconstructing intracranial activity from scalp recordings."
     },
     {
-      "key": "zhou2026brain",
-      "title": "Learning from Brain Topography: A Hierarchical Local-Global Graph-Transformer Network for EEG Emotion Recognition",
-      "venue": "arXiv preprint arXiv:2601.10525",
-      "year": "2026",
-      "type": "article",
-      "doi": "https://doi.org/10.48550/arxiv.2601.10525",
-      "arxiv": "https://arxiv.org/abs/2601.10525",
-      "url": "",
-      "primary_area": "corpora",
-      "areas": [
-        "corpora"
-      ],
-      "tier": "Foundations",
-      "sections": [
-        "Target validity"
-      ],
-      "cite_count": 1,
-      "code": "",
-      "levels": [],
-      "note": "Topography as the structure the model builds on."
-    },
-    {
       "key": "guo2026mad",
-      "title": "MAD: A Multimodal and Multi-perspective Affective Dataset with Hierarchical Annotations",
+      "title": "MAD: A multimodal and multi-perspective affective dataset with hierarchical annotations",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2603.06206",
+      "doi": "https://doi.org/10.48550/arxiv.2603.06206",
       "arxiv": "https://arxiv.org/abs/2603.06206",
       "url": "",
       "primary_area": "corpora",
@@ -502,11 +458,11 @@
     },
     {
       "key": "tang2026peakflow",
-      "title": "PeakFlow: Peak-Guided Coarse-to-Refined Modeling for EEG-Based Dynamic Affective Trajectory Prediction",
+      "title": "PeakFlow: Peak-guided coarse-to-refined modeling for EEG-based dynamic affective trajectory prediction",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.18671",
+      "doi": "https://doi.org/10.48550/arxiv.2607.18671",
       "arxiv": "https://arxiv.org/abs/2607.18671",
       "url": "",
       "primary_area": "corpora",
@@ -526,12 +482,12 @@
     },
     {
       "key": "xu2025refs",
-      "title": "REFS: Robust EEG feature selection with missing multi-dimensional annotation for emotion recognition",
-      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "title": "REFS: Robust EEG feature selection with incomplete labels for multi-dimensional emotion recognition",
+      "venue": "J. Neural Eng.",
       "year": "2026",
       "type": "article",
-      "doi": "https://doi.org/10.48550/arXiv.2508.05933",
-      "arxiv": "https://arxiv.org/abs/2508.05933",
+      "doi": "https://doi.org/10.1088/1741-2552/aeb97e",
+      "arxiv": "",
       "url": "",
       "primary_area": "corpora",
       "areas": [
@@ -548,11 +504,11 @@
     },
     {
       "key": "li2026sa",
-      "title": "SA-HGNN: Sample-Adaptive Hyperbolic Graph Neural Network for EEG-Based Depression Recognition",
+      "title": "SA-HGNN: Sample-adaptive hyperbolic graph neural network for EEG-based depression recognition",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.02063",
+      "doi": "https://doi.org/10.48550/arxiv.2607.02063",
       "arxiv": "https://arxiv.org/abs/2607.02063",
       "url": "",
       "primary_area": "corpora",
@@ -570,11 +526,11 @@
     },
     {
       "key": "kukhilava2025evaluation",
-      "title": "Evaluation in EEG Emotion Recognition: State-of-the-Art Review and Unified Framework",
+      "title": "Evaluation in EEG emotion recognition: State-of-the-art review and unified framework",
       "venue": "",
       "year": "2025",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2505.18175",
+      "doi": "https://doi.org/10.48550/arxiv.2505.18175",
       "arxiv": "https://arxiv.org/abs/2505.18175",
       "url": "",
       "primary_area": "corpora",
@@ -597,8 +553,8 @@
     },
     {
       "key": "jiang2025seedvii",
-      "title": "SEED-VII: A Multimodal Dataset of Six Basic Emotions With Continuous Labels for Emotion Recognition",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "SEED-VII: A multimodal dataset of six basic emotions with continuous labels for emotion recognition",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2025",
       "type": "article",
       "doi": "https://doi.org/10.1109/taffc.2024.3485057",
@@ -620,7 +576,7 @@
     {
       "key": "chen2023faced",
       "title": "A large finer-grained affective computing EEG dataset",
-      "venue": "Scientific Data",
+      "venue": "Sci. Data",
       "year": "2023",
       "type": "article",
       "doi": "https://doi.org/10.1038/s41597-023-02650-w",
@@ -641,8 +597,8 @@
     },
     {
       "key": "liu2022comparing",
-      "title": "Comparing Recognition Performance and Robustness of Multimodal Deep Learning Models for Multimodal Emotion Recognition",
-      "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+      "title": "Comparing recognition performance and robustness of multimodal deep learning models for multimodal emotion recognition",
+      "venue": "IEEE Trans. Cogn. Dev. Syst.",
       "year": "2022",
       "type": "article",
       "doi": "https://doi.org/10.1109/tcds.2021.3071170",
@@ -663,8 +619,8 @@
     },
     {
       "key": "zhang2022visual2eeg",
-      "title": "Visual-to-EEG Cross-Modal Knowledge Distillation for Continuous Emotion Recognition",
-      "venue": "Pattern Recognition",
+      "title": "Visual-to-EEG cross-modal knowledge distillation for continuous emotion recognition",
+      "venue": "Pattern Recognit.",
       "year": "2022",
       "type": "article",
       "doi": "https://doi.org/10.1016/j.patcog.2022.108833",
@@ -685,11 +641,11 @@
     },
     {
       "key": "mirandacorrea2021amigos",
-      "title": "AMIGOS: A Dataset for Affect, Personality and Mood Research on Individuals and Groups",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "AMIGOS: A dataset for affect, personality and mood research on individuals and groups",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2021",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2018.2884461",
+      "doi": "https://doi.org/10.1109/taffc.2018.2884461",
       "arxiv": "",
       "url": "",
       "primary_area": "corpora",
@@ -707,8 +663,8 @@
     },
     {
       "key": "piho2020mutual",
-      "title": "A Mutual Information Based Adaptive Windowing of Informative EEG for Emotion Recognition",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "A mutual information based adaptive windowing of informative EEG for emotion recognition",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2020",
       "type": "article",
       "doi": "https://doi.org/10.1109/taffc.2018.2840973",
@@ -729,8 +685,8 @@
     },
     {
       "key": "zheng2019emotionmeter",
-      "title": "EmotionMeter: A Multimodal Framework for Recognizing Human Emotions",
-      "venue": "IEEE Transactions on Cybernetics",
+      "title": "EmotionMeter: A multimodal framework for recognizing human emotions",
+      "venue": "IEEE Trans. Cybern.",
       "year": "2019",
       "type": "article",
       "doi": "https://doi.org/10.1109/tcyb.2018.2797176",
@@ -751,11 +707,11 @@
     },
     {
       "key": "song2019mped",
-      "title": "MPED: A Multi-Modal Physiological Emotion Database for Discrete Emotion Recognition",
+      "title": "MPED: A multi-modal physiological emotion database for discrete emotion recognition",
       "venue": "IEEE Access",
       "year": "2019",
       "type": "article",
-      "doi": "https://doi.org/10.1109/ACCESS.2019.2891579",
+      "doi": "https://doi.org/10.1109/access.2019.2891579",
       "arxiv": "",
       "url": "",
       "primary_area": "corpora",
@@ -774,7 +730,7 @@
     {
       "key": "rudin2019explain",
       "title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
-      "venue": "Nature Machine Intelligence",
+      "venue": "Nat. Mach. Intell.",
       "year": "2019",
       "type": "article",
       "doi": "https://doi.org/10.1038/s42256-019-0048-x",
@@ -797,11 +753,11 @@
     },
     {
       "key": "katsigiannis2018dreamer",
-      "title": "DREAMER: A Database for Emotion Recognition Through EEG and ECG Signals From Wireless Low-cost Off-the-Shelf Devices",
-      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "DREAMER: A database for emotion recognition through EEG and ECG signals from wireless low-cost off-the-shelf devices",
+      "venue": "IEEE J. Biomed. Health Inform.",
       "year": "2018",
       "type": "article",
-      "doi": "https://doi.org/10.1109/JBHI.2017.2688239",
+      "doi": "https://doi.org/10.1109/jbhi.2017.2688239",
       "arxiv": "",
       "url": "",
       "primary_area": "corpora",
@@ -819,8 +775,8 @@
     },
     {
       "key": "woo2017buildingbiomarkers",
-      "title": "Building Better Biomarkers: Brain Models in Translational Neuroimaging",
-      "venue": "Nature Neuroscience",
+      "title": "Building better biomarkers: Brain models in translational neuroimaging",
+      "venue": "Nat. Neurosci.",
       "year": "2017",
       "type": "article",
       "doi": "https://doi.org/10.1038/nn.4478",
@@ -846,7 +802,7 @@
     {
       "key": "drysdale2017depressionsubtypes",
       "title": "Resting-state connectivity biomarkers define neurophysiological subtypes of depression",
-      "venue": "Nature Medicine",
+      "venue": "Nat. Med.",
       "year": "2017",
       "type": "article",
       "doi": "https://doi.org/10.1038/nm.4246",
@@ -867,8 +823,8 @@
     },
     {
       "key": "zheng2015investigating",
-      "title": "Investigating Critical Frequency Bands and Channels for EEG-Based Emotion Recognition with Deep Neural Networks",
-      "venue": "IEEE Transactions on Autonomous Mental Development",
+      "title": "Investigating critical frequency bands and channels for EEG-based emotion recognition with deep neural networks",
+      "venue": "IEEE Trans. Auton. Ment. Dev.",
       "year": "2015",
       "type": "article",
       "doi": "https://doi.org/10.1109/tamd.2015.2431497",
@@ -880,17 +836,18 @@
       ],
       "tier": "Foundations",
       "sections": [
-        "Decoding Targets and Datasets"
+        "Decoding Targets and Datasets",
+        "__intro__"
       ],
-      "cite_count": 1,
+      "cite_count": 2,
       "code": "",
       "levels": [],
       "note": "The reference corpus for stimulus-elicited emotion labels."
     },
     {
       "key": "soleymani2012mahnob",
-      "title": "A Multimodal Database for Affect Recognition and Implicit Tagging",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "A multimodal database for affect recognition and implicit tagging",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2012",
       "type": "article",
       "doi": "https://doi.org/10.1109/t-affc.2011.25",
@@ -911,8 +868,8 @@
     },
     {
       "key": "koelstra2012deap",
-      "title": "DEAP: A Database for Emotion Analysis Using Physiological Signals",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "DEAP: A database for emotion analysis using physiological signals",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2012",
       "type": "article",
       "doi": "https://doi.org/10.1109/t-affc.2011.15",
@@ -932,12 +889,58 @@
       "note": "The standard continuous valence and arousal corpus."
     },
     {
+      "key": "weng2026masked",
+      "title": "Masked generative-contrastive representation learning for cross-dataset EEG-based emotion recognition",
+      "venue": "Neurocomputing",
+      "year": "2027",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.neucom.2026.135030",
+      "arxiv": "",
+      "url": "",
+      "primary_area": "architectures",
+      "areas": [
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Model Architectures and Pre-Training"
+      ],
+      "cite_count": 1,
+      "code": "",
+      "levels": [],
+      "note": "Masked and generative objectives combined for cross-subject learning."
+    },
+    {
+      "key": "wang2025fourier",
+      "title": "A novel Fourier adjacency transformer for advanced EEG emotion recognition",
+      "venue": "Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Interv.",
+      "year": "2026",
+      "type": "inproceedings",
+      "doi": "https://doi.org/10.1007/978-3-032-05162-2_2",
+      "arxiv": "",
+      "url": "",
+      "primary_area": "architectures",
+      "areas": [
+        "evaluation",
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Evaluation Settings and Leakage",
+        "Model Architectures and Pre-Training"
+      ],
+      "cite_count": 2,
+      "code": "",
+      "levels": [],
+      "note": "Builds the periodic and aperiodic distinction into the architecture."
+    },
+    {
       "key": "hwang2026b",
-      "title": "B[FM]$^2$: Brain Foundation Model via Flow Matching with SplitUNet",
+      "title": "B[FM]$^2$: Brain foundation model via flow matching with SplitUNet",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2606.20812",
+      "doi": "https://doi.org/10.48550/arxiv.2606.20812",
       "arxiv": "https://arxiv.org/abs/2606.20812",
       "url": "",
       "primary_area": "architectures",
@@ -955,11 +958,11 @@
     },
     {
       "key": "zhou2026brainbench",
-      "title": "BrainBench: Benchmarking Large Language Models for Comprehensive EEG Understanding",
+      "title": "BrainBench: Benchmarking large language models for comprehensive EEG understanding",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2608.04156",
+      "doi": "https://doi.org/10.48550/arxiv.2608.04156",
       "arxiv": "https://arxiv.org/abs/2608.04156",
       "url": "",
       "primary_area": "architectures",
@@ -979,11 +982,11 @@
     },
     {
       "key": "mahuas2026cocot",
-      "title": "CoCoT-EEG: Contrastive-Pretrained Multiscale Convolutional Transformer for EEG Decoding",
+      "title": "CoCoT-EEG: Contrastive-pretrained multiscale convolutional transformer for EEG decoding",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.09543",
+      "doi": "https://doi.org/10.48550/arxiv.2607.09543",
       "arxiv": "https://arxiv.org/abs/2607.09543",
       "url": "",
       "primary_area": "architectures",
@@ -1001,11 +1004,11 @@
     },
     {
       "key": "minnick2026implicit",
-      "title": "Implicit Behavioral Decoding from Next-Step Spike Forecasts at Population Scale",
+      "title": "Implicit behavioral decoding from next-step spike forecasts at population scale",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2605.12999",
+      "doi": "https://doi.org/10.48550/arxiv.2605.12999",
       "arxiv": "https://arxiv.org/abs/2605.12999",
       "url": "",
       "primary_area": "architectures",
@@ -1024,11 +1027,11 @@
     {
       "key": "lopes2026learning",
       "title": "Learning aligned EEG representations with subject-specific encoders",
-      "venue": "",
+      "venue": "Sci. Rep.",
       "year": "2026",
-      "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2606.16462",
-      "arxiv": "https://arxiv.org/abs/2606.16462",
+      "type": "article",
+      "doi": "https://doi.org/10.1038/s41598-026-69220-z",
+      "arxiv": "",
       "url": "",
       "primary_area": "architectures",
       "areas": [
@@ -1044,13 +1047,13 @@
       "note": "Shared representations with a subject-specific encoder on top."
     },
     {
-      "key": "weng2026masked",
-      "title": "Masked Generative-Contrastive Representation Learning for Cross-Dataset EEG-Based Emotion Recognition",
-      "venue": "arXiv preprint arXiv:2607.04139",
+      "key": "zhou2026brain",
+      "title": "Learning from brain topography: A hierarchical local-global graph-transformer network for EEG emotion recognition",
+      "venue": "",
       "year": "2026",
-      "type": "article",
-      "doi": "https://doi.org/10.48550/arxiv.2607.04139",
-      "arxiv": "https://arxiv.org/abs/2607.04139",
+      "type": "misc",
+      "doi": "https://doi.org/10.48550/arxiv.2601.10525",
+      "arxiv": "https://arxiv.org/abs/2601.10525",
       "url": "",
       "primary_area": "architectures",
       "areas": [
@@ -1063,15 +1066,15 @@
       "cite_count": 1,
       "code": "",
       "levels": [],
-      "note": "Masked and generative objectives combined for cross-subject learning."
+      "note": "Topography as the structure the model builds on."
     },
     {
       "key": "gong2026mscgc",
-      "title": "MSCGC-KAN: Multi-scale Causal Graph Convolution and Kolmogorov-Arnold Feature Mapping for EEG Emotion Recognition",
+      "title": "MSCGC-KAN: Multi-scale causal graph convolution and KAN-inspired analytic-basis mapping for EEG emotion recognition",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2605.26624",
+      "doi": "https://doi.org/10.48550/arxiv.2605.26624",
       "arxiv": "https://arxiv.org/abs/2605.26624",
       "url": "",
       "primary_area": "architectures",
@@ -1089,11 +1092,11 @@
     },
     {
       "key": "fallahi2026neuroshield",
-      "title": "NeuroShield: A Device-Agnostic Foundation Model for EEG Authentication",
+      "title": "NeuroShield: A device-agnostic foundation model for EEG authentication",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2606.20673",
+      "doi": "https://doi.org/10.48550/arxiv.2606.20673",
       "arxiv": "https://arxiv.org/abs/2606.20673",
       "url": "",
       "primary_area": "architectures",
@@ -1112,11 +1115,145 @@
       "note": "Representations that identify the person who produced a recording."
     },
     {
-      "key": "li2025universal",
-      "title": "One Model for All: Universal Pre-training for EEG based Emotion Recognition across Heterogeneous Datasets and Paradigms",
-      "venue": "IEEE Transactions on Affective Computing",
+      "key": "gui2026spotr",
+      "title": "SPOTR: Spatio-temporal pooling one-token reconstruction for universal physiological signal self-supervised learning",
+      "venue": "Proc. 35th Int. Joint Conf. Artif. Intell.",
       "year": "2026",
+      "type": "inproceedings",
+      "doi": "https://doi.org/10.24963/ijcai.2026/612",
+      "arxiv": "https://arxiv.org/abs/2606.21973",
+      "url": "",
+      "primary_area": "architectures",
+      "areas": [
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Model Architectures and Pre-Training"
+      ],
+      "cite_count": 1,
+      "code": "https://github.com/5GYYYYY/SPOTR",
+      "levels": [],
+      "note": "One-token reconstruction as the pre-training objective."
+    },
+    {
+      "key": "segal2026stst",
+      "title": "STST-JEPA: Shallow-target spatio-temporal joint embedding prediction architecture for EEG self-supervised learning",
+      "venue": "",
+      "year": "2026",
+      "type": "misc",
+      "doi": "https://doi.org/10.48550/arxiv.2607.06629",
+      "arxiv": "https://arxiv.org/abs/2607.06629",
+      "url": "",
+      "primary_area": "architectures",
+      "areas": [
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Model Architectures and Pre-Training"
+      ],
+      "cite_count": 1,
+      "code": "",
+      "levels": [],
+      "note": "Joint embedding prediction for spatio-temporal structure."
+    },
+    {
+      "key": "sigdel2026rg",
+      "title": "The RG-flow transformer: Encoding scale-free dynamics in scarce EEG",
+      "venue": "",
+      "year": "2026",
+      "type": "misc",
+      "doi": "https://doi.org/10.48550/arxiv.2607.11950",
+      "arxiv": "https://arxiv.org/abs/2607.11950",
+      "url": "",
+      "primary_area": "architectures",
+      "areas": [
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Model Architectures and Pre-Training"
+      ],
+      "cite_count": 1,
+      "code": "",
+      "levels": [],
+      "note": "Scale-free dynamics, for corpora where there are few subjects."
+    },
+    {
+      "key": "cui2026transformer",
+      "title": "Transformer based model for spatiotemporal feature learning in EEG emotion recognition",
+      "venue": "",
+      "year": "2026",
+      "type": "misc",
+      "doi": "https://doi.org/10.48550/arxiv.2606.10718",
+      "arxiv": "https://arxiv.org/abs/2606.10718",
+      "url": "",
+      "primary_area": "architectures",
+      "areas": [
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Model Architectures and Pre-Training",
+        "__intro__"
+      ],
+      "cite_count": 2,
+      "code": "",
+      "levels": [],
+      "note": "A transformer over the spatio-temporal dimension of the recording."
+    },
+    {
+      "key": "sandino2025learning",
+      "title": "Learning the relative composition of EEG signals using pairwise relative shift pretraining",
+      "venue": "Proc. Workshop Found. Models Brain Body (BrainBodyFM)",
+      "year": "2025",
+      "type": "inproceedings",
+      "doi": "",
+      "arxiv": "",
+      "url": "https://openreview.net/forum?id=kk8EUOiILZ",
+      "primary_area": "architectures",
+      "areas": [
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Model Architectures and Pre-Training"
+      ],
+      "cite_count": 1,
+      "code": "",
+      "levels": [],
+      "note": "Pairwise relations instead of absolute values, so amplitude shifts do not matter."
+    },
+    {
+      "key": "zhou2024mimamba",
+      "title": "MiMamba: EEG-Based emotion recognition with multi-scale inverted mamba models",
+      "venue": "IEEE Trans. Affect. Comput.",
+      "year": "2025",
       "type": "article",
+      "doi": "https://doi.org/10.1109/taffc.2025.3587443",
+      "arxiv": "",
+      "url": "",
+      "primary_area": "architectures",
+      "areas": [
+        "architectures"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Model Architectures and Pre-Training",
+        "__intro__"
+      ],
+      "cite_count": 2,
+      "code": "",
+      "levels": [],
+      "note": "A state-space backbone that scales to long sequences."
+    },
+    {
+      "key": "li2025universal",
+      "title": "One model for all: Universal pre-training for EEG based emotion recognition across heterogeneous datasets and paradigms",
+      "venue": "",
+      "year": "2025",
+      "type": "misc",
       "doi": "",
       "arxiv": "https://arxiv.org/abs/2511.08444",
       "url": "",
@@ -1140,167 +1277,9 @@
       "note": "A shared channel vocabulary, and a subject-specific encoder on top of it."
     },
     {
-      "key": "gui2026spotr",
-      "title": "SPOTR: Spatio-temporal Pooling One-Token Reconstruction for Universal Physiological Signal Self-supervised Learning",
-      "venue": "Proceedings of the International Joint Conference on Artificial Intelligence (IJCAI-ECAI)",
-      "year": "2026",
-      "type": "inproceedings",
-      "doi": "",
-      "arxiv": "https://arxiv.org/abs/2606.21973",
-      "url": "",
-      "primary_area": "architectures",
-      "areas": [
-        "architectures"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Model Architectures and Pre-Training"
-      ],
-      "cite_count": 1,
-      "code": "https://github.com/5GYYYYY/SPOTR",
-      "levels": [],
-      "note": "One-token reconstruction as the pre-training objective."
-    },
-    {
-      "key": "segal2026stst",
-      "title": "STST-JEPA: Shallow-Target Spatio-Temporal Joint Embedding Prediction Architecture For EEG Self-Supervised Learning",
-      "venue": "",
-      "year": "2026",
-      "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.06629",
-      "arxiv": "https://arxiv.org/abs/2607.06629",
-      "url": "",
-      "primary_area": "architectures",
-      "areas": [
-        "architectures"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Model Architectures and Pre-Training"
-      ],
-      "cite_count": 1,
-      "code": "",
-      "levels": [],
-      "note": "Joint embedding prediction for spatio-temporal structure."
-    },
-    {
-      "key": "sigdel2026rg",
-      "title": "The RG-Flow Transformer: Encoding Scale-Free Dynamics in Scarce EEG",
-      "venue": "",
-      "year": "2026",
-      "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.11950",
-      "arxiv": "https://arxiv.org/abs/2607.11950",
-      "url": "",
-      "primary_area": "architectures",
-      "areas": [
-        "architectures"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Model Architectures and Pre-Training"
-      ],
-      "cite_count": 1,
-      "code": "",
-      "levels": [],
-      "note": "Scale-free dynamics, for corpora where there are few subjects."
-    },
-    {
-      "key": "cui2026transformer",
-      "title": "Transformer Based Model for Spatiotemporal Feature Learning in EEG Emotion Recognition",
-      "venue": "arXiv preprint arXiv:2606.10718",
-      "year": "2026",
-      "type": "article",
-      "doi": "https://doi.org/10.48550/arxiv.2606.10718",
-      "arxiv": "https://arxiv.org/abs/2606.10718",
-      "url": "",
-      "primary_area": "architectures",
-      "areas": [
-        "architectures"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Model Architectures and Pre-Training",
-        "__intro__"
-      ],
-      "cite_count": 2,
-      "code": "",
-      "levels": [],
-      "note": "A transformer over the spatio-temporal dimension of the recording."
-    },
-    {
-      "key": "wang2025fourier",
-      "title": "A novel Fourier Adjacency Transformer for advanced EEG emotion recognition",
-      "venue": "Medical Image Computing and Computer Assisted Intervention - MICCAI 2025",
-      "year": "2025",
-      "type": "inproceedings",
-      "doi": "https://doi.org/10.1007/978-3-032-05162-2_2",
-      "arxiv": "",
-      "url": "",
-      "primary_area": "architectures",
-      "areas": [
-        "evaluation",
-        "architectures"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Evaluation Settings and Leakage",
-        "Model Architectures and Pre-Training"
-      ],
-      "cite_count": 2,
-      "code": "",
-      "levels": [],
-      "note": "Builds the periodic and aperiodic distinction into the architecture."
-    },
-    {
-      "key": "sandino2025learning",
-      "title": "Learning the relative composition of EEG signals using pairwise relative shift pretraining",
-      "venue": "Workshop on Foundation Models for the Brain and Body (BrainBodyFM) at the Conference on Neural Information Processing Systems (NeurIPS)",
-      "year": "2025",
-      "type": "inproceedings",
-      "doi": "",
-      "arxiv": "",
-      "url": "https://openreview.net/forum?id=kk8EUOiILZ",
-      "primary_area": "architectures",
-      "areas": [
-        "architectures"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Model Architectures and Pre-Training"
-      ],
-      "cite_count": 1,
-      "code": "",
-      "levels": [],
-      "note": "Pairwise relations instead of absolute values, so amplitude shifts do not matter."
-    },
-    {
-      "key": "zhou2024mimamba",
-      "title": "miMamba: EEG-based Emotion Recognition with Multi-scale Inverted Mamba Models",
-      "venue": "IEEE Transactions on Affective Computing",
-      "year": "2025",
-      "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2025.3587443",
-      "arxiv": "",
-      "url": "",
-      "primary_area": "architectures",
-      "areas": [
-        "architectures"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Model Architectures and Pre-Training",
-        "__intro__"
-      ],
-      "cite_count": 2,
-      "code": "",
-      "levels": [],
-      "note": "A state-space backbone that scales to long sequences."
-    },
-    {
       "key": "zhang2024brantx",
-      "title": "Brant-X: A Unified Physiological Signal Alignment Framework",
-      "venue": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '24)",
+      "title": "Brant-X: A unified physiological signal alignment framework",
+      "venue": "Proc. 30th ACM SIGKDD Conf. Knowl. Discov. Data Min.",
       "year": "2024",
       "type": "inproceedings",
       "doi": "https://doi.org/10.1145/3637528.3671953",
@@ -1321,8 +1300,8 @@
     },
     {
       "key": "zhang2023brant",
-      "title": "Brant: Foundation Model for Intracranial Neural Signal",
-      "venue": "Advances in Neural Information Processing Systems 36 (NeurIPS 2023)",
+      "title": "Brant: Foundation model for intracranial neural signal",
+      "venue": "Proc. Adv. Neural Inf. Process. Syst.",
       "year": "2023",
       "type": "inproceedings",
       "doi": "https://doi.org/10.52202/075280-1144",
@@ -1343,11 +1322,11 @@
     },
     {
       "key": "tao2023cwsa",
-      "title": "EEG-Based Emotion Recognition via Channel-Wise Attention and Self Attention",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "EEG-Based emotion recognition via channel-wise attention and self attention",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2023",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2020.3025777",
+      "doi": "https://doi.org/10.1109/taffc.2020.3025777",
       "arxiv": "",
       "url": "",
       "primary_area": "architectures",
@@ -1365,8 +1344,8 @@
     },
     {
       "key": "chao2023rgan",
-      "title": "Multi-Channel EEG Emotion Recognition through Residual Graph Attention Neural Network",
-      "venue": "Frontiers in Neuroscience",
+      "title": "Multi-channel EEG emotion recognition through residual graph attention neural network",
+      "venue": "Front. Neurosci.",
       "year": "2023",
       "type": "article",
       "doi": "https://doi.org/10.3389/fnins.2023.1135850",
@@ -1388,11 +1367,11 @@
     },
     {
       "key": "zhong2022regularized",
-      "title": "EEG-Based Emotion Recognition Using Regularized Graph Neural Networks",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "EEG-Based emotion recognition using regularized graph neural networks",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2022",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2020.2994159",
+      "doi": "https://doi.org/10.1109/taffc.2020.2994159",
       "arxiv": "",
       "url": "",
       "primary_area": "architectures",
@@ -1410,11 +1389,11 @@
     },
     {
       "key": "song2020dynamical",
-      "title": "EEG Emotion Recognition Using Dynamical Graph Convolutional Neural Networks",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "EEG emotion recognition using dynamical graph convolutional neural networks",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2020",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2018.2817622",
+      "doi": "https://doi.org/10.1109/taffc.2018.2817622",
       "arxiv": "",
       "url": "",
       "primary_area": "architectures",
@@ -1434,11 +1413,34 @@
       "note": "The dynamic graph convolution most cross-subject work is compared against."
     },
     {
+      "key": "meng2026group",
+      "title": "Group resonance network: Learnable prototypes and multi-subject resonance for EEG emotion recognition",
+      "venue": "Lecture Notes in Computer Science",
+      "year": "2027",
+      "type": "inproceedings",
+      "doi": "https://doi.org/10.1007/978-3-032-38398-3_10",
+      "arxiv": "https://arxiv.org/abs/2603.11119",
+      "url": "",
+      "primary_area": "generalization",
+      "areas": [
+        "generalization"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Distribution Shift and Transfer",
+        "Transfer"
+      ],
+      "cite_count": 2,
+      "code": "",
+      "levels": [],
+      "note": "Learnable prototypes instead of one model per subject."
+    },
+    {
       "key": "imtiaz2026enhanced",
-      "title": "An Enhanced Source-Free Unsupervised Domain Adaptation Framework for Cross-Dataset EEG Emotion Recognition via Predictive Coding and Test-Time Training",
-      "venue": "arXiv preprint arXiv:2606.28202",
+      "title": "An enhanced source-free unsupervised domain adaptation framework for cross-dataset EEG emotion recognition via predictive coding and test-time training",
+      "venue": "",
       "year": "2026",
-      "type": "article",
+      "type": "misc",
       "doi": "https://doi.org/10.48550/arxiv.2606.28202",
       "arxiv": "https://arxiv.org/abs/2606.28202",
       "url": "",
@@ -1458,10 +1460,10 @@
     },
     {
       "key": "li2026boundary",
-      "title": "Boundary-aware Prototype-driven Adversarial Alignment for Cross-Corpus EEG Emotion Recognition",
-      "venue": "arXiv preprint arXiv:2603.26713",
+      "title": "Boundary-aware prototype-driven adversarial alignment for cross-corpus EEG emotion recognition",
+      "venue": "",
       "year": "2026",
-      "type": "article",
+      "type": "misc",
       "doi": "https://doi.org/10.48550/arxiv.2603.26713",
       "arxiv": "https://arxiv.org/abs/2603.26713",
       "url": "",
@@ -1480,80 +1482,11 @@
       "note": "PAA-L: SEED-IV $ $ SEED, Three-class emotion recognition on unified labels"
     },
     {
-      "key": "yan2025cross",
-      "title": "Cross-domain EEG-based Emotion Recognition with Contrastive Learning",
-      "venue": "ICASSP 2026: IEEE International Conference on Acoustics, Speech and Signal Processing",
-      "year": "2026",
-      "type": "inproceedings",
-      "doi": "https://doi.org/10.1109/ICASSP55912.2026.11460520",
-      "arxiv": "",
-      "url": "",
-      "primary_area": "generalization",
-      "areas": [
-        "generalization"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Distribution Shift and Transfer"
-      ],
-      "cite_count": 2,
-      "code": "https://github.com/Xeaver/EmotionCLIP",
-      "levels": [],
-      "note": "EEG matched against text, and the small annotated set it needs."
-    },
-    {
-      "key": "jang2025crossmodal",
-      "title": "Cross-Modal Consistency-Guided Active Learning for Affective BCI Systems",
-      "venue": "2026 14th International Conference on Brain-Computer Interface (BCI)",
-      "year": "2026",
-      "type": "inproceedings",
-      "doi": "https://doi.org/10.1109/BCI69045.2026.11435036",
-      "arxiv": "",
-      "url": "",
-      "primary_area": "generalization",
-      "areas": [
-        "generalization",
-        "applications"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Distribution Shift and Transfer",
-        "Neuroadaptive Interfaces"
-      ],
-      "cite_count": 2,
-      "code": "",
-      "levels": [],
-      "note": "Active learning that chooses which samples to label next."
-    },
-    {
-      "key": "xie2026cross",
-      "title": "Cross-Subject EEG Emotion Recognition Based on Temporal Asynchronous Alignment Contrastive Learning",
-      "venue": "arXiv preprint arXiv:2605.22379",
-      "year": "2026",
-      "type": "article",
-      "doi": "https://doi.org/10.48550/arxiv.2605.22379",
-      "arxiv": "https://arxiv.org/abs/2605.22379",
-      "url": "",
-      "primary_area": "generalization",
-      "areas": [
-        "generalization"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Distribution Shift and Transfer",
-        "Transfer"
-      ],
-      "cite_count": 3,
-      "code": "",
-      "levels": [],
-      "note": "TA2CL: SEED; FACED, Emotion classification with three, nine, and two classes"
-    },
-    {
       "key": "qing2026dive",
-      "title": "Dive into Waves: Morlet Spectral Transformer for Cross-Subject Emotion Decoding from EEG",
-      "venue": "arXiv preprint arXiv:2606.00884",
+      "title": "Context-aware tokenization for cross-subject emotion decoding from EEG",
+      "venue": "",
       "year": "2026",
-      "type": "article",
+      "type": "misc",
       "doi": "https://doi.org/10.48550/arxiv.2606.00884",
       "arxiv": "https://arxiv.org/abs/2606.00884",
       "url": "",
@@ -1576,11 +1509,80 @@
       "note": "Same data, pre-trained and task-specific, with the gap between them measured."
     },
     {
-      "key": "chen2025emod",
-      "title": "EMOD: A Unified EEG Emotion Representation Framework Leveraging V-A Guided Contrastive Learning",
-      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "key": "yan2025cross",
+      "title": "Cross-domain EEG-based emotion recognition with contrastive learning",
+      "venue": "Proc. IEEE Int. Conf. Acoust., Speech Signal Process.",
       "year": "2026",
-      "type": "article",
+      "type": "inproceedings",
+      "doi": "https://doi.org/10.1109/icassp55912.2026.11460520",
+      "arxiv": "",
+      "url": "",
+      "primary_area": "generalization",
+      "areas": [
+        "generalization"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Distribution Shift and Transfer"
+      ],
+      "cite_count": 2,
+      "code": "https://github.com/Xeaver/EmotionCLIP",
+      "levels": [],
+      "note": "EEG matched against text, and the small annotated set it needs."
+    },
+    {
+      "key": "jang2025crossmodal",
+      "title": "Cross-modal consistency-guided active learning for affective BCI systems",
+      "venue": "Proc. 14th Int. Conf. Brain-Computer Interface",
+      "year": "2026",
+      "type": "inproceedings",
+      "doi": "https://doi.org/10.1109/bci69045.2026.11435036",
+      "arxiv": "",
+      "url": "",
+      "primary_area": "generalization",
+      "areas": [
+        "generalization",
+        "applications"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Distribution Shift and Transfer",
+        "Neuroadaptive Interfaces"
+      ],
+      "cite_count": 2,
+      "code": "",
+      "levels": [],
+      "note": "Active learning that chooses which samples to label next."
+    },
+    {
+      "key": "xie2026cross",
+      "title": "Cross-subject EEG emotion recognition based on temporal asynchronous alignment contrastive learning",
+      "venue": "",
+      "year": "2026",
+      "type": "misc",
+      "doi": "https://doi.org/10.48550/arxiv.2605.22379",
+      "arxiv": "https://arxiv.org/abs/2605.22379",
+      "url": "",
+      "primary_area": "generalization",
+      "areas": [
+        "generalization"
+      ],
+      "tier": "Methods",
+      "sections": [
+        "Distribution Shift and Transfer",
+        "Transfer"
+      ],
+      "cite_count": 3,
+      "code": "",
+      "levels": [],
+      "note": "TA2CL: SEED; FACED, Emotion classification with three, nine, and two classes"
+    },
+    {
+      "key": "chen2025emod",
+      "title": "EMOD: A unified EEG emotion representation framework leveraging V-A guided contrastive learning",
+      "venue": "Proc. AAAI Conf. Artif. Intell.",
+      "year": "2026",
+      "type": "inproceedings",
       "doi": "https://doi.org/10.1609/aaai.v40i21.38796",
       "arxiv": "",
       "url": "",
@@ -1602,11 +1604,11 @@
     },
     {
       "key": "kuang2026graph",
-      "title": "Graph-Regularized Deep Learning for EEG-Based Emotion Recognition with Psychologically-Grounded Label Structure",
+      "title": "Graph-regularized deep learning for EEG-based emotion recognition with psychologically-grounded label structure",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.07773",
+      "doi": "https://doi.org/10.48550/arxiv.2607.07773",
       "arxiv": "https://arxiv.org/abs/2607.07773",
       "url": "",
       "primary_area": "generalization",
@@ -1623,35 +1625,12 @@
       "note": "Graph regularisation on the electrode adjacency structure."
     },
     {
-      "key": "meng2026group",
-      "title": "Group Resonance Network: Learnable Prototypes and Multi-Subject Resonance for EEG Emotion Recognition",
-      "venue": "",
-      "year": "2026",
-      "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2603.11119",
-      "arxiv": "https://arxiv.org/abs/2603.11119",
-      "url": "",
-      "primary_area": "generalization",
-      "areas": [
-        "generalization"
-      ],
-      "tier": "Methods",
-      "sections": [
-        "Distribution Shift and Transfer",
-        "Transfer"
-      ],
-      "cite_count": 2,
-      "code": "",
-      "levels": [],
-      "note": "Learnable prototypes instead of one model per subject."
-    },
-    {
       "key": "wang2025hedn",
-      "title": "HEDN: A Hard-Easy Dual Network with Source Reliability Assessment for Cross-Subject EEG Emotion Recognition",
-      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "HEDN: A hard-easy dual network with source reliability assessment for cross-subject EEG emotion recognition",
+      "venue": "IEEE J. Biomed. Health Inform.",
       "year": "2026",
       "type": "article",
-      "doi": "https://doi.org/10.1109/JBHI.2026.3708734",
+      "doi": "https://doi.org/10.1109/jbhi.2026.3708734",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -1670,8 +1649,8 @@
     },
     {
       "key": "zhou2026local",
-      "title": "Local-Global Feature Fusion for Subject-Independent EEG Emotion Recognition",
-      "venue": "Proceedings of the IEEE Engineering in Medicine and Biology Society Annual Conference (EMBC)",
+      "title": "Local-global feature fusion for subject-independent EEG emotion recognition",
+      "venue": "Proc. IEEE Eng. Med. Biol. Soc. Annu. Conf.",
       "year": "2026",
       "type": "inproceedings",
       "doi": "",
@@ -1693,10 +1672,10 @@
     },
     {
       "key": "zhou2026prism",
-      "title": "PRISM: Prioritized Channel Importance with Semi-supervised Domain Adaptation for Cross-Subject EEG Emotion Recognition",
-      "venue": "arXiv preprint arXiv:2607.00358",
+      "title": "PRISM: Prioritized channel importance with semi-supervised domain adaptation for cross-subject EEG emotion recognition",
+      "venue": "",
       "year": "2026",
-      "type": "article",
+      "type": "misc",
       "doi": "https://doi.org/10.48550/arxiv.2607.00358",
       "arxiv": "https://arxiv.org/abs/2607.00358",
       "url": "",
@@ -1716,11 +1695,11 @@
     },
     {
       "key": "liu2026rector",
-      "title": "RECTOR: Masked Region-Channel-Temporal Modeling for Affective and Cognitive Representation Learning",
+      "title": "RECTOR: Masked region-channel-temporal modeling for affective and cognitive representation learning",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2606.15278",
+      "doi": "https://doi.org/10.48550/arxiv.2606.15278",
       "arxiv": "https://arxiv.org/abs/2606.15278",
       "url": "",
       "primary_area": "generalization",
@@ -1741,11 +1720,11 @@
     },
     {
       "key": "wu2026region",
-      "title": "Region-aware Spatiotemporal Modeling with Collaborative Domain Generalization for Cross-Subject EEG Emotion Recognition",
-      "venue": "Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "title": "Region-aware spatiotemporal modeling with collaborative domain generalization for cross-subject EEG emotion recognition",
+      "venue": "",
       "year": "2026",
-      "type": "inproceedings",
-      "doi": "",
+      "type": "misc",
+      "doi": "https://doi.org/10.48550/arxiv.2601.15615",
       "arxiv": "https://arxiv.org/abs/2601.15615",
       "url": "",
       "primary_area": "generalization",
@@ -1767,8 +1746,8 @@
     },
     {
       "key": "liu2025ssas",
-      "title": "SSAS: Cross-subject EEG-based Emotion Recognition through Source Selection with Adversarial Strategy",
-      "venue": "Expert Systems with Applications",
+      "title": "SSAS: Cross-subject EEG-based emotion recognition through source selection with adversarial strategy",
+      "venue": "Expert Syst. Appl.",
       "year": "2026",
       "type": "article",
       "doi": "https://doi.org/10.1016/j.eswa.2025.130843",
@@ -1792,11 +1771,11 @@
     },
     {
       "key": "hong2025adaptive",
-      "title": "Adaptive Domain Alignment Neural Networks for Cross-Domain EEG Emotion Recognition",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "Adaptive domain alignment neural networks for cross-domain EEG emotion recognition",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2025",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2024.3480355",
+      "doi": "https://doi.org/10.1109/taffc.2024.3480355",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -1814,10 +1793,10 @@
     },
     {
       "key": "mirzaei2025eeg",
-      "title": "EEG-based Graph-guided Domain Adaptation for Robust Cross-Session Emotion Recognition",
-      "venue": "arXiv preprint arXiv:2512.23526",
+      "title": "EEG-Based graph-guided domain adaptation for robust cross-session emotion recognition",
+      "venue": "",
       "year": "2025",
-      "type": "article",
+      "type": "misc",
       "doi": "https://doi.org/10.48550/arxiv.2512.23526",
       "arxiv": "https://arxiv.org/abs/2512.23526",
       "url": "",
@@ -1837,11 +1816,11 @@
     },
     {
       "key": "qiu2025elpg",
-      "title": "ELPG-DTFS: Prior-Guided Adaptive Time-Frequency Graph Neural Network for EEG Depression Diagnosis",
+      "title": "ELPG-DTFS: Prior-guided adaptive time-frequency graph neural network for EEG depression diagnosis",
       "venue": "",
       "year": "2025",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2509.24860",
+      "doi": "https://doi.org/10.48550/arxiv.2509.24860",
       "arxiv": "https://arxiv.org/abs/2509.24860",
       "url": "",
       "primary_area": "generalization",
@@ -1861,11 +1840,11 @@
     },
     {
       "key": "li2025freqdgt",
-      "title": "FreqDGT: Frequency-Adaptive Dynamic Graph Networks with Transformer for Cross-subject EEG Emotion Recognition",
-      "venue": "2025 International Conference on Machine Intelligence and Nature-Inspired Computing (MIND)",
+      "title": "FreqDGT: Frequency-adaptive dynamic graph networks with transformer for cross-subject EEG emotion recognition",
+      "venue": "Proc. Int. Conf. Mach. Intell. Nature-Inspired Comput.",
       "year": "2025",
       "type": "inproceedings",
-      "doi": "https://doi.org/10.1109/MIND67540.2025.11351599",
+      "doi": "https://doi.org/10.1109/mind67540.2025.11351599",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -1883,11 +1862,11 @@
     },
     {
       "key": "ye2025interpretable",
-      "title": "Hierarchical Dynamic Graph Convolutional Network With Interpretability for EEG-Based Emotion Recognition",
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "title": "Hierarchical dynamic graph convolutional network with interpretability for EEG-based emotion recognition",
+      "venue": "IEEE Trans. Neural Netw. Learn. Syst.",
       "year": "2025",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TNNLS.2022.3225855",
+      "doi": "https://doi.org/10.1109/tnnls.2022.3225855",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -1907,8 +1886,8 @@
     },
     {
       "key": "zhang2025multidataset",
-      "title": "Multi-dataset Joint Pre-training of Emotional EEG Enables Generalizable Affective Computing",
-      "venue": "Advances in Neural Information Processing Systems 38 (NeurIPS 2025)",
+      "title": "Multi-dataset joint pre-training of emotional EEG enables generalizable affective computing",
+      "venue": "Proc. Adv. Neural Inf. Process. Syst.",
       "year": "2025",
       "type": "inproceedings",
       "doi": "https://doi.org/10.52202/085713-5515",
@@ -1933,11 +1912,11 @@
     },
     {
       "key": "chang2025hyperbolic",
-      "title": "Multi-Scale Hyperbolic Contrastive Learning for Cross-Subject EEG Emotion Recognition",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "Multi-scale hyperbolic contrastive learning for cross-subject EEG emotion recognition",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2025",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2025.3535542",
+      "doi": "https://doi.org/10.1109/taffc.2025.3535542",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -1957,11 +1936,11 @@
     },
     {
       "key": "tang2025sda",
-      "title": "SDA-DDA Semi-supervised Domain Adaptation with Dynamic Distribution Alignment Network For Emotion Recognition Using EEG Signals",
+      "title": "SDA-DDA semi-supervised domain adaptation with dynamic distribution alignment network for emotion recognition using EEG signals",
       "venue": "",
       "year": "2025",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2502.16485",
+      "doi": "https://doi.org/10.48550/arxiv.2502.16485",
       "arxiv": "https://arxiv.org/abs/2502.16485",
       "url": "",
       "primary_area": "generalization",
@@ -1980,11 +1959,11 @@
     },
     {
       "key": "gong2025tahag",
-      "title": "TAHAG: Two-Stage Domain Adaptation With Hybrid Adaptive Graph Learning for EEG Emotion Recognition",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "TAHAG: Two-stage domain adaptation with hybrid adaptive graph learning for EEG emotion recognition",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2025",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2025.3580787",
+      "doi": "https://doi.org/10.1109/taffc.2025.3580787",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -2002,11 +1981,11 @@
     },
     {
       "key": "gu2023dggn",
-      "title": "A Domain Generative Graph Network for EEG-Based Emotion Recognition",
-      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "title": "A domain generative graph network for EEG-based emotion recognition",
+      "venue": "IEEE J. Biomed. Health Inform.",
       "year": "2023",
       "type": "article",
-      "doi": "https://doi.org/10.1109/JBHI.2023.3242090",
+      "doi": "https://doi.org/10.1109/jbhi.2023.3242090",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -2024,11 +2003,11 @@
     },
     {
       "key": "shen2023contrastive",
-      "title": "Contrastive Learning of Subject-Invariant EEG Representations for Cross-Subject Emotion Recognition",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "Contrastive learning of subject-invariant EEG representations for cross-subject emotion recognition",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2023",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2022.3164516",
+      "doi": "https://doi.org/10.1109/taffc.2022.3164516",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -2046,8 +2025,8 @@
     },
     {
       "key": "jaiswal2023subject",
-      "title": "Towards Subject Agnostic Affective Emotion Recognition",
-      "venue": "Proceedings of the 2nd International Workshop on Multimodal Human Understanding for the Web and Social Media (MUWS 2023), co-located with the 32nd ACM International Conference on Information and Knowledge Management",
+      "title": "Towards subject agnostic affective emotion recognition",
+      "venue": "Proc. 2nd Int. Workshop Multimodal Human Understanding Web Social Media",
       "year": "2023",
       "type": "inproceedings",
       "doi": "",
@@ -2070,11 +2049,11 @@
     },
     {
       "key": "zhang2022parse",
-      "title": "PARSE: Pairwise Alignment of Representations in Semi-Supervised EEG Learning for Emotion Recognition",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "PARSE: Pairwise alignment of representations in semi-supervised EEG learning for emotion recognition",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2022",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2022.3210441",
+      "doi": "https://doi.org/10.1109/taffc.2022.3210441",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -2093,10 +2072,10 @@
     {
       "key": "wu2022transfer",
       "title": "Transfer learning for EEG-based brain-computer interfaces: A review of progress made since 2016",
-      "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+      "venue": "IEEE Trans. Cogn. Dev. Syst.",
       "year": "2022",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TCDS.2020.3007453",
+      "doi": "https://doi.org/10.1109/tcds.2020.3007453",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -2115,8 +2094,8 @@
     },
     {
       "key": "wang2021prototype",
-      "title": "A Prototype-Based SPD Matrix Network for Domain Adaptation EEG Emotion Recognition",
-      "venue": "Pattern Recognition",
+      "title": "A prototype-based SPD matrix network for domain adaptation EEG emotion recognition",
+      "venue": "Pattern Recognit.",
       "year": "2021",
       "type": "article",
       "doi": "https://doi.org/10.1016/j.patcog.2020.107626",
@@ -2137,7 +2116,7 @@
     },
     {
       "key": "wan2021transfer",
-      "title": "A Review on Transfer Learning in EEG Signal Analysis",
+      "title": "A review on transfer learning in EEG signal analysis",
       "venue": "Neurocomputing",
       "year": "2021",
       "type": "article",
@@ -2160,11 +2139,11 @@
     },
     {
       "key": "he2020euclidean",
-      "title": "Transfer learning for brain-computer interfaces: A Euclidean space data alignment approach",
-      "venue": "IEEE Transactions on Biomedical Engineering",
+      "title": "Transfer learning for brain-computer interfaces: A euclidean space data alignment approach",
+      "venue": "IEEE Trans. Biomed. Eng.",
       "year": "2020",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TBME.2019.2913914",
+      "doi": "https://doi.org/10.1109/tbme.2019.2913914",
       "arxiv": "",
       "url": "",
       "primary_area": "generalization",
@@ -2186,7 +2165,7 @@
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2606.08583",
+      "doi": "https://doi.org/10.48550/arxiv.2606.08583",
       "arxiv": "https://arxiv.org/abs/2606.08583",
       "url": "",
       "primary_area": "evaluation",
@@ -2204,11 +2183,11 @@
     },
     {
       "key": "suo2026evaluation",
-      "title": "Cross-Subject Generalization in EEG Emotion Recognition",
+      "title": "Checkpoint selection and evaluation in EEG emotion recognition",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.27655",
+      "doi": "https://doi.org/10.48550/arxiv.2607.27655",
       "arxiv": "https://arxiv.org/abs/2607.27655",
       "url": "",
       "primary_area": "evaluation",
@@ -2228,11 +2207,11 @@
     },
     {
       "key": "hu2026see",
-      "title": "See the Emotion: A Facial Emoji Proxy Modeling for EEG Emotion Recognition",
-      "venue": "Proceedings of the 43rd International Conference on Machine Learning (ICML)",
+      "title": "See the emotion: A facial emoji proxy modeling for EEG emotion recognition",
+      "venue": "Proc. 43rd Int. Conf. Mach. Learn.",
       "year": "2026",
       "type": "inproceedings",
-      "doi": "https://doi.org/10.48550/arXiv.2607.02912",
+      "doi": "https://doi.org/10.48550/arxiv.2607.02912",
       "arxiv": "https://arxiv.org/abs/2607.02912",
       "url": "",
       "primary_area": "evaluation",
@@ -2250,11 +2229,11 @@
     },
     {
       "key": "jiang2025interpretable",
-      "title": "Interpretable Dual-Filter Fuzzy Neural Networks for Affective Brain-Computer Interfaces",
+      "title": "Interpretable dual-filter fuzzy neural networks for affective brain-computer interfaces",
       "venue": "",
       "year": "2025",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2502.17445",
+      "doi": "https://doi.org/10.48550/arxiv.2502.17445",
       "arxiv": "https://arxiv.org/abs/2502.17445",
       "url": "",
       "primary_area": "evaluation",
@@ -2272,11 +2251,11 @@
     },
     {
       "key": "monroydcroz2026minimalist",
-      "title": "A Minimalist Brain-Computer Musical Interface for Real-Time Emotion-Driven Sonification: System Design and Preliminary Evaluation",
+      "title": "A minimalist brain-computer musical interface for real-time emotion-driven sonification: System design and preliminary evaluation",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2606.01473",
+      "doi": "https://doi.org/10.48550/arxiv.2606.01473",
       "arxiv": "https://arxiv.org/abs/2606.01473",
       "url": "",
       "primary_area": "maturity",
@@ -2302,7 +2281,7 @@
     {
       "key": "yang2026crosstask",
       "title": "Cross-task, explainable and real-time decoding of human emotion states by integrating gray and white matter intracranial neural activity",
-      "venue": "Nature Computational Science",
+      "venue": "Nat. Comput. Sci.",
       "year": "2026",
       "type": "article",
       "doi": "https://doi.org/10.1038/s43588-026-01021-w",
@@ -2334,11 +2313,11 @@
     },
     {
       "key": "zhang2026mindmelody",
-      "title": "MindMelody: A Closed-Loop EEG-Driven System for Personalized Music Intervention",
+      "title": "MindMelody: A closed-loop EEG-driven system for personalized music intervention",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2605.01235",
+      "doi": "https://doi.org/10.48550/arxiv.2605.01235",
       "arxiv": "https://arxiv.org/abs/2605.01235",
       "url": "",
       "primary_area": "maturity",
@@ -2364,11 +2343,11 @@
     },
     {
       "key": "li2026mindpilot",
-      "title": "MindPilot: Closed-loop Visual Stimulation Optimization for Brain Modulation with EEG-guided Diffusion",
+      "title": "MindPilot: Closed-loop visual stimulation optimization for brain modulation with EEG-guided diffusion",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2602.10552",
+      "doi": "https://doi.org/10.48550/arxiv.2602.10552",
       "arxiv": "https://arxiv.org/abs/2602.10552",
       "url": "",
       "primary_area": "maturity",
@@ -2393,7 +2372,7 @@
     },
     {
       "key": "kosmyna2026neuroskill",
-      "title": "NeuroSkill(tm): Proactive Real-Time Agentic System Capable of Modeling Human State of Mind",
+      "title": "NeuroSkill(tm): Proactive real-time agentic system capable of modeling human state of mind",
       "venue": "",
       "year": "2026",
       "type": "misc",
@@ -2422,11 +2401,11 @@
     },
     {
       "key": "wen2025adaptivecopilot",
-      "title": "AdaptiveCoPilot: Design and Testing of a NeuroAdaptive LLM Cockpit Guidance System in both Novice and Expert Pilots",
-      "venue": "2025 IEEE Conference Virtual Reality and 3D User Interfaces (VR)",
+      "title": "AdaptiveCoPilot: Design and testing of a NeuroAdaptive LLM cockpit guidance system in both novice and expert pilots",
+      "venue": "Proc. IEEE Conf. Virtual Reality 3D User Interfaces",
       "year": "2025",
       "type": "inproceedings",
-      "doi": "https://doi.org/10.1109/VR59515.2025.00088",
+      "doi": "https://doi.org/10.1109/vr59515.2025.00088",
       "arxiv": "",
       "url": "",
       "primary_area": "maturity",
@@ -2451,9 +2430,31 @@
       "note": "Workload-adaptive guidance, where adaptation produced more errors than the baseline."
     },
     {
+      "key": "chen2025abci",
+      "title": "EEG-based affective brain-computer interfaces: Recent advancements and future challenges",
+      "venue": "J. Neural Eng.",
+      "year": "2025",
+      "type": "article",
+      "doi": "https://doi.org/10.1088/1741-2552/ade290",
+      "arxiv": "",
+      "url": "",
+      "primary_area": "maturity",
+      "areas": [
+        "maturity"
+      ],
+      "tier": "Validation",
+      "sections": [
+        "__intro__"
+      ],
+      "cite_count": 2,
+      "code": "",
+      "levels": [],
+      "note": "The closest overview: EEG-based aBCI from recognition to feedback and regulation."
+    },
+    {
       "key": "baradari2025neurochat",
-      "title": "NeuroChat: A Neuroadaptive AI Chatbot for Customizing Learning Experiences",
-      "venue": "Proceedings of the 7th ACM Conference on Conversational User Interfaces",
+      "title": "NeuroChat: A neuroadaptive AI chatbot for customizing learning experiences",
+      "venue": "Proc. 7th ACM Conf. Conversational User Interfaces",
       "year": "2025",
       "type": "inproceedings",
       "doi": "https://doi.org/10.1145/3719160.3736623",
@@ -2479,9 +2480,31 @@
       "note": "Engagement-adaptive dialogue, where adaptation changed the measure but not learning."
     },
     {
+      "key": "chen2025constructingabci",
+      "title": "Toward the construction of affective brain-computer interface: A systematic review",
+      "venue": "ACM Comput. Surv.",
+      "year": "2025",
+      "type": "article",
+      "doi": "https://doi.org/10.1145/3712259",
+      "arxiv": "",
+      "url": "",
+      "primary_area": "maturity",
+      "areas": [
+        "maturity"
+      ],
+      "tier": "Validation",
+      "sections": [
+        "__intro__"
+      ],
+      "cite_count": 1,
+      "code": "",
+      "levels": [],
+      "note": "A systematic review of aBCI construction, centred on individual differences."
+    },
+    {
       "key": "oganesian2024brain",
-      "title": "Brain–computer interfaces for neuropsychiatric disorders",
-      "venue": "Nature Reviews Bioengineering",
+      "title": "Brain-computer interfaces for neuropsychiatric disorders",
+      "venue": "Nat. Rev. Bioeng.",
       "year": "2024",
       "type": "article",
       "doi": "https://doi.org/10.1038/s44222-024-00177-2",
@@ -2506,7 +2529,7 @@
     {
       "key": "gill2023pilot",
       "title": "A pilot study of closed-loop neuromodulation for treatment-resistant post-traumatic stress disorder",
-      "venue": "Nature Communications",
+      "venue": "Nat. Commun.",
       "year": "2023",
       "type": "article",
       "doi": "https://doi.org/10.1038/s41467-023-38712-1",
@@ -2564,8 +2587,8 @@
     },
     {
       "key": "xiao2023decoding",
-      "title": "Decoding Depression Severity From Intracranial Neural Activity",
-      "venue": "Biological Psychiatry",
+      "title": "Decoding depression severity from intracranial neural activity",
+      "venue": "Biol. Psychiatry",
       "year": "2023",
       "type": "article",
       "doi": "https://doi.org/10.1016/j.biopsych.2023.01.020",
@@ -2624,11 +2647,11 @@
     },
     {
       "key": "huang2023neurofeedback",
-      "title": "Neurofeedback Training With an Electroencephalogram-Based Brain-Computer Interface Enhances Emotion Regulation",
-      "venue": "IEEE Transactions on Affective Computing",
+      "title": "Neurofeedback training with an electroencephalogram-based brain-computer interface enhances emotion regulation",
+      "venue": "IEEE Trans. Affect. Comput.",
       "year": "2023",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TAFFC.2021.3134183",
+      "doi": "https://doi.org/10.1109/taffc.2021.3134183",
       "arxiv": "",
       "url": "",
       "primary_area": "maturity",
@@ -2651,7 +2674,7 @@
     {
       "key": "bijanzadeh2022decoding",
       "title": "Decoding naturalistic affective behaviour from spectro-spatial features in multiday human iEEG",
-      "venue": "Nature Human Behaviour",
+      "venue": "Nat. Hum. Behav.",
       "year": "2022",
       "type": "article",
       "doi": "https://doi.org/10.1038/s41562-022-01310-0",
@@ -2685,7 +2708,7 @@
     {
       "key": "scangos2021closedloop",
       "title": "Closed-loop neuromodulation in an individual with treatment-resistant depression",
-      "venue": "Nature Medicine",
+      "venue": "Nat. Med.",
       "year": "2021",
       "type": "article",
       "doi": "https://doi.org/10.1038/s41591-021-01480-w",
@@ -2716,7 +2739,7 @@
     {
       "key": "sani2018mood",
       "title": "Mood variations decoded from multi-site intracranial human brain activity",
-      "venue": "Nature Biotechnology",
+      "venue": "Nat. Biotechnol.",
       "year": "2018",
       "type": "article",
       "doi": "https://doi.org/10.1038/nbt.4200",
@@ -2746,8 +2769,8 @@
     },
     {
       "key": "sitaram2017neurofeedback",
-      "title": "Closed-Loop Brain Training: The Science of Neurofeedback",
-      "venue": "Nature Reviews Neuroscience",
+      "title": "Closed-loop brain training: The science of neurofeedback",
+      "venue": "Nat. Rev. Neurosci.",
       "year": "2017",
       "type": "article",
       "doi": "https://doi.org/10.1038/nrn.2016.164",
@@ -2771,7 +2794,7 @@
     {
       "key": "chaudhary2016bci",
       "title": "Brain-computer interfaces for communication and rehabilitation",
-      "venue": "Nature Reviews Neurology",
+      "venue": "Nat. Rev. Neurol.",
       "year": "2016",
       "type": "article",
       "doi": "https://doi.org/10.1038/nrneurol.2016.113",
@@ -2783,18 +2806,17 @@
       ],
       "tier": "Validation",
       "sections": [
-        "__applications_intro__",
-        "__intro__"
+        "__applications_intro__"
       ],
-      "cite_count": 3,
+      "cite_count": 1,
       "code": "",
       "levels": [],
       "note": "The clinical landscape of BCIs for communication and rehabilitation."
     },
     {
       "key": "debettencourt2015",
-      "title": "Closed-Loop Training of Attention with Real-Time Brain Imaging",
-      "venue": "Nature Neuroscience",
+      "title": "Closed-loop training of attention with real-time brain imaging",
+      "venue": "Nat. Neurosci.",
       "year": "2015",
       "type": "article",
       "doi": "https://doi.org/10.1038/nn.3940",
@@ -2817,11 +2839,11 @@
     },
     {
       "key": "xie2026harnesssurvey",
-      "title": "A Survey on AI Agent Harness",
+      "title": "A survey on AI agent harness",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.13140/RG.2.2.31393.57447",
+      "doi": "https://doi.org/10.13140/rg.2.2.31393.57447",
       "arxiv": "",
       "url": "https://github.com/HKUST-KnowComp/Awesome-Agent-Harness",
       "primary_area": "closed-loop",
@@ -2839,11 +2861,11 @@
     },
     {
       "key": "zhou2026brainagent",
-      "title": "BrainAgent: A Large Language Model-Driven Multi-Agent Framework for Autonomous Brain Signal Understanding",
+      "title": "BrainAgent: A large language model-driven multi-agent framework for autonomous brain signal understanding",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2606.25400",
+      "doi": "https://doi.org/10.48550/arxiv.2606.25400",
       "arxiv": "https://arxiv.org/abs/2606.25400",
       "url": "",
       "primary_area": "closed-loop",
@@ -2860,13 +2882,13 @@
       "note": "An LLM-driven multi-agent framework over EEG."
     },
     {
-      "key": "zhou2026eegdancer",
-      "title": "EEGDancer: Dynamic Emotion Latent Space Masked Modeling with Reinforcement Learning for EEG Continuous Emotion Prediction",
-      "venue": "arXiv preprint arXiv:2606.05855",
+      "key": "zhang2026closedloop",
+      "title": "Closed-loop EEG-based neurofeedback and brain-computer interface interventions for mental health: A review",
+      "venue": "Front. Neurosci.",
       "year": "2026",
       "type": "article",
-      "doi": "https://doi.org/10.48550/arxiv.2606.05855",
-      "arxiv": "https://arxiv.org/abs/2606.05855",
+      "doi": "https://doi.org/10.3389/fnins.2026.1914165",
+      "arxiv": "",
       "url": "",
       "primary_area": "closed-loop",
       "areas": [
@@ -2874,39 +2896,17 @@
       ],
       "tier": "Systems",
       "sections": [
-        "Real-time operation"
+        "__intro__"
       ],
       "cite_count": 1,
       "code": "",
       "levels": [],
-      "note": "Dynamic emotion latent space with masked modelling."
-    },
-    {
-      "key": "djibrina2026energy",
-      "title": "Energy Landscapes of Emotion: Quantifying Brain Network Stability During Happy and Sad Face Processing Using EEG-Based Hopfield Energy",
-      "venue": "arXiv preprint arXiv:2603.27644",
-      "year": "2026",
-      "type": "article",
-      "doi": "https://doi.org/10.48550/arxiv.2603.27644",
-      "arxiv": "https://arxiv.org/abs/2603.27644",
-      "url": "",
-      "primary_area": "closed-loop",
-      "areas": [
-        "closed-loop"
-      ],
-      "tier": "Systems",
-      "sections": [
-        "Real-time operation"
-      ],
-      "cite_count": 1,
-      "code": "",
-      "levels": [],
-      "note": "Emotion as the stability of a network, rather than a label."
+      "note": "A PRISMA review of closed-loop EEG BCI interventions and their feedback designs."
     },
     {
       "key": "kabotyanski2026intracranial",
-      "title": "Intracranial Neural Biomarkers of Psychiatric Symptoms and Their Utility for Guiding Neuromodulation Therapy: A Systematic Review",
-      "venue": "Biological Psychiatry",
+      "title": "Intracranial neural biomarkers of psychiatric symptoms and their utility for guiding neuromodulation therapy: A systematic review",
+      "venue": "Biol. Psychiatry",
       "year": "2026",
       "type": "article",
       "doi": "https://doi.org/10.1016/j.biopsych.2025.10.005",
@@ -2934,32 +2934,9 @@
       "note": "Which intracranial biomarkers could actually guide stimulation."
     },
     {
-      "key": "xiong2025affective",
-      "title": "Affective Brain Computer InterfaceUsing closed-loop BCI to recognize emotions and solve emotion problems",
-      "venue": "Transactions on Computer Science and Intelligent Systems Research",
-      "year": "2025",
-      "type": "article",
-      "doi": "https://doi.org/10.62051/39m2yk04",
-      "arxiv": "",
-      "url": "",
-      "primary_area": "closed-loop",
-      "areas": [
-        "closed-loop"
-      ],
-      "tier": "Systems",
-      "sections": [
-        "__applications_intro__",
-        "__intro__"
-      ],
-      "cite_count": 3,
-      "code": "",
-      "levels": [],
-      "note": "A closed-loop BCI that recognises affect and responds in kind."
-    },
-    {
       "key": "duraisamy2025adaptive",
-      "title": "An Adaptive Brain-Computer Interface Game with Blink Controls and Cognitive State Monitoring",
-      "venue": "Companion Proceedings of the 30th International Conference on Intelligent User Interfaces",
+      "title": "An adaptive brain-computer interface game with blink controls and cognitive state monitoring",
+      "venue": "Companion Proc. 30th ACM Int. Conf. Intell. User Interfaces",
       "year": "2025",
       "type": "inproceedings",
       "doi": "https://doi.org/10.1145/3708557.3716365",
@@ -2982,13 +2959,13 @@
     },
     {
       "key": "yik2025neurobench",
-      "title": "The NeuroBench Framework for Benchmarking Neuromorphic Computing Algorithms and Systems",
-      "venue": "Nature Communications",
+      "title": "The NeuroBench framework for benchmarking neuromorphic computing algorithms and systems",
+      "venue": "Nat. Commun.",
       "year": "2025",
       "type": "article",
       "doi": "https://doi.org/10.1038/s41467-025-56739-4",
       "arxiv": "",
-      "url": "https://doi.org/10.1038/s41467-025-56739-4",
+      "url": "",
       "primary_area": "closed-loop",
       "areas": [
         "closed-loop"
@@ -3004,7 +2981,7 @@
     },
     {
       "key": "willett2023speech",
-      "title": "A High-Performance Speech Neuroprosthesis",
+      "title": "A high-performance speech neuroprosthesis",
       "venue": "Nature",
       "year": "2023",
       "type": "article",
@@ -3026,11 +3003,11 @@
     },
     {
       "key": "moses2021neuroprosthesis",
-      "title": "Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria",
-      "venue": "New England Journal of Medicine",
+      "title": "Neuroprosthesis for decoding speech in a paralyzed person with anarthria",
+      "venue": "N. Engl. J. Med.",
       "year": "2021",
       "type": "article",
-      "doi": "https://doi.org/10.1056/NEJMoa2027540",
+      "doi": "https://doi.org/10.1056/nejmoa2027540",
       "arxiv": "",
       "url": "",
       "primary_area": "closed-loop",
@@ -3048,8 +3025,8 @@
     },
     {
       "key": "shanechi2019brain",
-      "title": "Brain–machine interfaces from motor to mood",
-      "venue": "Nature Neuroscience",
+      "title": "Brain-machine interfaces from motor to mood",
+      "venue": "Nat. Neurosci.",
       "year": "2019",
       "type": "article",
       "doi": "https://doi.org/10.1038/s41593-019-0488-y",
@@ -3071,12 +3048,34 @@
       "note": "From motor control to mood: what brain-machine interfaces could reach."
     },
     {
-      "key": "he2026i",
-      "title": "I 2RiMA: Spectral Riemannian Representation with Temporal Attention for Mental Stress Detection based on EEG Signals",
+      "key": "zhou2026eegdancer",
+      "title": "EEGDancer: Dynamic emotion latent space masked modeling with reinforcement learning for EEG continuous emotion prediction",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.01279",
+      "doi": "https://doi.org/10.48550/arxiv.2606.05855",
+      "arxiv": "https://arxiv.org/abs/2606.05855",
+      "url": "",
+      "primary_area": "applications",
+      "areas": [
+        "applications"
+      ],
+      "tier": "Systems",
+      "sections": [
+        "Affect Monitoring and Assessment"
+      ],
+      "cite_count": 1,
+      "code": "",
+      "levels": [],
+      "note": "Dynamic emotion latent space with masked modelling."
+    },
+    {
+      "key": "he2026i",
+      "title": "I 2RiMA: Spectral Riemannian representation with temporal attention for mental stress detection based on EEG signals",
+      "venue": "",
+      "year": "2026",
+      "type": "misc",
+      "doi": "https://doi.org/10.48550/arxiv.2607.01279",
       "arxiv": "https://arxiv.org/abs/2607.01279",
       "url": "",
       "primary_area": "applications",
@@ -3094,11 +3093,11 @@
     },
     {
       "key": "pan2026arousal",
-      "title": "Toward Annotation-Efficient Continuous Emotion Arousal Quantification via Group-Level EEG Dynamic Neural Synchrony",
+      "title": "Toward annotation-efficient continuous emotion arousal quantification via group-level EEG dynamic neural synchrony",
       "venue": "",
       "year": "2026",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2607.28204",
+      "doi": "https://doi.org/10.48550/arxiv.2607.28204",
       "arxiv": "https://arxiv.org/abs/2607.28204",
       "url": "",
       "primary_area": "applications",
@@ -3116,11 +3115,11 @@
     },
     {
       "key": "nassibi2025systematic",
-      "title": "A Systematic Review of EEG-based Machine Intelligence Algorithms for Depression Diagnosis, and Monitoring",
+      "title": "A systematic review of EEG-based machine intelligence algorithms for depression diagnosis, and monitoring",
       "venue": "",
       "year": "2025",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2503.19820",
+      "doi": "https://doi.org/10.48550/arxiv.2503.19820",
       "arxiv": "https://arxiv.org/abs/2503.19820",
       "url": "",
       "primary_area": "applications",
@@ -3139,11 +3138,11 @@
     },
     {
       "key": "hazra2025bridging",
-      "title": "Bridging Accuracy and Explainability in EEG-based Graph Attention Network for Depression Detection",
+      "title": "Bridging accuracy and explainability in EEG-based graph attention network for depression detection",
       "venue": "",
       "year": "2025",
       "type": "misc",
-      "doi": "https://doi.org/10.48550/arXiv.2511.05537",
+      "doi": "https://doi.org/10.48550/arxiv.2511.05537",
       "arxiv": "https://arxiv.org/abs/2511.05537",
       "url": "",
       "primary_area": "applications",
@@ -3161,11 +3160,11 @@
     },
     {
       "key": "kwok2025fairness",
-      "title": "Machine Learning Fairness for Depression Detection using EEG Data",
-      "venue": "2025 IEEE 22nd International Symposium on Biomedical Imaging (ISBI)",
+      "title": "Machine learning fairness for depression detection using EEG data",
+      "venue": "Proc. IEEE 22nd Int. Symp. Biomed. Imaging",
       "year": "2025",
       "type": "inproceedings",
-      "doi": "https://doi.org/10.1109/ISBI60581.2025.10980986",
+      "doi": "https://doi.org/10.1109/isbi60581.2025.10980986",
       "arxiv": "",
       "url": "",
       "primary_area": "applications",
@@ -3185,8 +3184,8 @@
     },
     {
       "key": "herbuela2025realtime",
-      "title": "Realtime Multimodal Emotion Estimation using Behavioral and Neurophysiological Data",
-      "venue": "Proceedings of the 27th International Conference on Multimodal Interaction (ICMI)",
+      "title": "Realtime multimodal emotion estimation using behavioral and neurophysiological data",
+      "venue": "Proc. 27th ACM Int. Conf. Multimodal Interaction",
       "year": "2025",
       "type": "inproceedings",
       "doi": "https://doi.org/10.1145/3716553.3757092",
@@ -3209,7 +3208,7 @@
     {
       "key": "zotev2020simultaneous",
       "title": "Effects of simultaneous real-time fMRI and EEG neurofeedback in major depressive disorder evaluated with brain electromagnetic tomography",
-      "venue": "NeuroImage: Clinical",
+      "venue": "NeuroImage Clin.",
       "year": "2020",
       "type": "article",
       "doi": "https://doi.org/10.1016/j.nicl.2020.102459",
@@ -3253,8 +3252,8 @@
     },
     {
       "key": "rao2018direct",
-      "title": "Direct Electrical Stimulation of Lateral Orbitofrontal Cortex Acutely Improves Mood in Individuals with Symptoms of Depression",
-      "venue": "Current Biology",
+      "title": "Direct electrical stimulation of lateral orbitofrontal cortex acutely improves mood in individuals with symptoms of depression",
+      "venue": "Curr. Biol.",
       "year": "2018",
       "type": "article",
       "doi": "https://doi.org/10.1016/j.cub.2018.10.026",
@@ -3275,7 +3274,7 @@
     },
     {
       "key": "lozano2013",
-      "title": "Probing and Regulating Dysfunctional Circuits Using Deep Brain Stimulation",
+      "title": "Probing and regulating dysfunctional circuits using deep brain stimulation",
       "venue": "Neuron",
       "year": "2013",
       "type": "article",
@@ -3297,13 +3296,13 @@
     },
     {
       "key": "li2025neuraldiffuser",
-      "title": "NeuralDiffuser: Neuroscience-Inspired Diffusion Guidance for fMRI Visual Reconstruction",
-      "venue": "IEEE Transactions on Image Processing",
+      "title": "NeuralDiffuser: Neuroscience-inspired diffusion guidance for fMRI visual reconstruction",
+      "venue": "IEEE Trans. Image Process.",
       "year": "2025",
       "type": "article",
-      "doi": "https://doi.org/10.1109/TIP.2025.3526051",
+      "doi": "https://doi.org/10.1109/tip.2025.3526051",
       "arxiv": "",
-      "url": "https://doi.org/10.1109/TIP.2025.3526051",
+      "url": "",
       "primary_area": "governance",
       "areas": [
         "governance"
@@ -3319,8 +3318,8 @@
     },
     {
       "key": "steinert2020wiredemotions",
-      "title": "Wired Emotions: Ethical Issues of Affective Brain-Computer Interfaces",
-      "venue": "Science and Engineering Ethics",
+      "title": "Wired emotions: Ethical issues of affective brain-computer interfaces",
+      "venue": "Sci. Eng. Ethics",
       "year": "2020",
       "type": "article",
       "doi": "https://doi.org/10.1007/s11948-019-00087-2",

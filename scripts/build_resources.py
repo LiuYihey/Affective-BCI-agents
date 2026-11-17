@@ -492,6 +492,9 @@ NOTES = {
     "nassibi2025systematic": "A map of the diagnostic EEG literature for affective states.",
     "kukhilava2025evaluation": "A survey of 216 papers on how the split was chosen.",
     "wang2025fourier": "Builds the periodic and aperiodic distinction into the architecture.",
+    "chen2025abci": "The closest overview: EEG-based aBCI from recognition to feedback and regulation.",
+    "chen2025constructingabci": "A systematic review of aBCI construction, centred on individual differences.",
+    "zhang2026closedloop": "A PRISMA review of closed-loop EEG BCI interventions and their feedback designs.",
 }
 
 
@@ -536,7 +539,6 @@ FALLBACK_NOTES = {
     "wang2021prototype": "Prototypes in the SPD manifold, where covariance is the natural representation.",
     "wan2021transfer": "A review of transfer learning in EEG analysis.",
     "he2020euclidean": "Transfer that works in the SPD space of covariance matrices.",
-    "kim2026closed": "Soft bioelectronic interfaces for closed-loop neurofeedback.",
     "pham2026cross": "Reconstructing intracranial activity from scalp recordings.",
     "zhou2026brain": "Topography as the structure the model builds on.",
     "li2026sa": "Hyperbolic geometry for depression recognition.",
@@ -545,7 +547,6 @@ FALLBACK_NOTES = {
     "zhang2022visual2eeg": "Knowledge distilled from visual stimuli into EEG representations.",
     "drysdale2017depressionsubtypes": "Resting-state subtypes of depression, and their response to treatment.",
     "zhou2026brainagent": "An LLM-driven multi-agent framework over EEG.",
-    "xiong2025affective": "A closed-loop BCI that recognises affect and responds in kind.",
     "duraisamy2025adaptive": "An adaptive game where the interface follows the user's state.",
     "herbuela2025realtime": "Real-time multimodal estimation, behaviour alongside the signal.",
     "willett2023speech": "62 words per minute from a speech neuroprosthesis.",
@@ -553,7 +554,6 @@ FALLBACK_NOTES = {
     "zotev2020simultaneous": "Simultaneous fMRI and EEG neurofeedback, and what each adds.",
     "shanechi2019brain": "From motor control to mood: what brain-machine interfaces could reach.",
     "zhou2026eegdancer": "Dynamic emotion latent space with masked modelling.",
-    "djibrina2026energy": "Emotion as the stability of a network, rather than a label.",
     "he2026i": "Spectral Riemannian representations with temporal attention.",
     "kabotyanski2026intracranial": "Which intracranial biomarkers could actually guide stimulation.",
     "pan2026arousal": "Annotation-efficient continuous arousal estimation.",

@@ -6,11 +6,11 @@
 
 **A working map of the field that turns a brain signal into an action.**
 
-127 references · 9 research areas · 16 corpora · 188 links
+127 references · 9 research areas · 16 corpora · 184 links
 
 [![References](https://img.shields.io/badge/references-127-2F6EA5?style=flat-square)](resources/papers.md)
 [![Areas](https://img.shields.io/badge/research%20areas-9-2F6EA5?style=flat-square)](resources/by-area/README.md)
-[![Links](https://img.shields.io/badge/links-188-0FDC78?style=flat-square)](resources/README.md)
+[![Links](https://img.shields.io/badge/links-184-0FDC78?style=flat-square)](resources/README.md)
 [![Code](https://img.shields.io/badge/public%20code-13-2F6EA5?style=flat-square)](resources/papers.md)
 [![License](https://img.shields.io/badge/license-MIT-C4622D?style=flat-square)](LICENSE)
 
@@ -106,13 +106,13 @@ runs.
 | Tier | Research area | What it settles | Refs |
 |:--|:--|:--|--:|
 | **Foundations** | [Signal Acquisition & Quality](resources/by-area/signal.md) | What the recording measures, and how much of it can be trusted | 8 |
-| | [Affective Targets & Corpora](resources/by-area/corpora.md) | Why a measurable proxy stands in for emotion, and what it then means | 33 |
-| **Methods** | [Decoding Architectures](resources/by-area/architectures.md) | How a recording is organised, and which objective decides what the model keeps | 28 |
+| | [Affective Targets & Corpora](resources/by-area/corpora.md) | Why a measurable proxy stands in for emotion, and what it then means | 31 |
+| **Methods** | [Decoding Architectures](resources/by-area/architectures.md) | How a recording is organised, and which objective decides what the model keeps | 29 |
 | | [Generalization & Transfer](resources/by-area/generalization.md) | The unit held out during testing states how far a result can travel | 36 |
 | **Validation** | [Evaluation & Leakage Control](resources/by-area/evaluation.md) | A favourable split or repeated test-set access can beat a better architecture | 9 |
-| | [Evidence Maturity](resources/by-area/maturity.md) | Lab estimates the state; Pilot changes something; Field holds up over time | 19 |
-| **Systems** | [Closed-Loop Systems](resources/by-area/closed-loop.md) | Sense proposes, Act decides, a harness keeps the system inside what was tested | 19 |
-| | [Application Domains](resources/by-area/applications.md) | Four families of system, and what each does with an estimate once it has it | 39 |
+| | [Evidence Maturity](resources/by-area/maturity.md) | Lab estimates the state; Pilot changes something; Field holds up over time | 21 |
+| **Systems** | [Closed-Loop Systems](resources/by-area/closed-loop.md) | Sense proposes, Act decides, a harness keeps the system inside what was tested | 17 |
+| | [Application Domains](resources/by-area/applications.md) | Four families of system, and what each does with an estimate once it has it | 40 |
 | **Boundaries** | [Governance & Ethics](resources/by-area/governance.md) | A neural recording reveals more than the purpose it was collected for | 7 |
 
 The nine areas in one table: [research-area index](resources/by-area/README.md).

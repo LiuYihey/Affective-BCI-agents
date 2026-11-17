@@ -3,7 +3,7 @@
 127 references from the affective BCI literature, every one linked. Organised by
 the **research area** a reference belongs to, not by the order of a paper.
 
-**188 links.** Every reference is one click from here — to the publisher's page,
+**184 links.** Every reference is one click from here — to the publisher's page,
 and to the preprint or the code where one exists.
 
 ## The nine research areas
@@ -15,13 +15,13 @@ meets them in.
 | Tier | Research area | References | Strongest on |
 |:--|:--|--:|:--|
 | **Foundations** | [Signal Acquisition & Quality](by-area/signal.md) | 8 | Modalities, artefact handling, few-channel recording |
-| | [Affective Targets & Corpora](by-area/corpora.md) | 33 | Target validity, annotation protocol, corpus scale |
-| **Methods** | [Decoding Architectures](by-area/architectures.md) | 28 | CNN / GNN / Transformer / SSM, self-supervised pre-training |
+| | [Affective Targets & Corpora](by-area/corpora.md) | 31 | Target validity, annotation protocol, corpus scale |
+| **Methods** | [Decoding Architectures](by-area/architectures.md) | 29 | CNN / GNN / Transformer / SSM, self-supervised pre-training |
 | | [Generalization & Transfer](by-area/generalization.md) | 36 | Cross-dataset transfer, domain generalisation, personalisation |
 | **Validation** | [Evaluation & Leakage Control](by-area/evaluation.md) | 9 | Split protocols, leakage, spectral confounds |
-| | [Evidence Maturity](by-area/maturity.md) | 19 | Lab / Pilot / Field, missing controls, outcome measures |
-| **Systems** | [Closed-Loop Systems](by-area/closed-loop.md) | 19 | Sense / Think / Act, action gating, agent harnesses |
-| | [Application Domains](by-area/applications.md) | 39 | Monitoring, neurofeedback, neuroadaptive, neuromodulation |
+| | [Evidence Maturity](by-area/maturity.md) | 21 | Lab / Pilot / Field, missing controls, outcome measures |
+| **Systems** | [Closed-Loop Systems](by-area/closed-loop.md) | 17 | Sense / Think / Act, action gating, agent harnesses |
+| | [Application Domains](by-area/applications.md) | 40 | Monitoring, neurofeedback, neuroadaptive, neuromodulation |
 | **Boundaries** | [Governance & Ethics](by-area/governance.md) | 7 | Consent scope, re-identification, retained state |
 
 A reference appears under every area it informs, so the counts sum to more
